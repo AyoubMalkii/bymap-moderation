@@ -53,7 +53,7 @@ python scripts/latency.py --url http://localhost:8000 # latency against a runnin
 docker build -t bymap-moderation . && docker run -p 8000:8000 bymap-moderation
 ```
 
-> The Dockerfile has not been built on my machine yet (Docker Desktop was not running). The service it starts was tested directly with uvicorn.
+> Tested: the image builds, the health check passes, and the container runs as an unprivileged user. Inside the container, p95 latency is 1.9 ms (`results/latency_docker.json`).
 
 ## API
 

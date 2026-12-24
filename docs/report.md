@@ -130,7 +130,7 @@ The API exposes it as `POST /images/duplicates` (upload an image; it is compared
 ## 8. Extensions done
 
 - **Latency and a target.** `scripts/latency.py`, 1,200 requests: **p50 4.5 ms, p95 5.2 ms, p99 5.8 ms over HTTP** against a running uvicorn server (in-process: p50 8.5 ms, p99 14.2 ms), on a laptop CPU, single process. Proposed target: **p95 under 50 ms** for the text endpoint. That leaves room for network, logging and a database write while staying invisible to a user posting. An LLM step on reviewed posts only would get its own asynchronous budget (seconds), outside the publishing path.
-- **Dockerfile**: Python 3.12-slim, non-root user, health check, 2 uvicorn workers.
+- **Dockerfile**: Python 3.12-slim, non-root user, health check, 2 uvicorn workers. Built and tested: the health check passes, and the container runs as user `app`. Inside the container, p95 latency is **1.9 ms**. Measured from Windows through Docker Desktop it is 48.8 ms; the ~45 ms difference is Docker Desktop's port forwarding into its VM, not the service, and would not exist on a Linux server (`results/latency_docker.json`).
 
 ## 9. Use of AI
 

@@ -1,0 +1,17 @@
+{
+  "from_windows_host_through_docker_desktop_port_forwarding": {
+    "requests": 1200,
+    "p50_ms": 46.85,
+    "p95_ms": 48.8,
+    "p99_ms": 49.56,
+    "mean_ms": 46.49
+  },
+  "from_inside_the_container": {
+    "requests": 1200,
+    "p50_ms": 1.69,
+    "p95_ms": 1.89,
+    "p99_ms": 2.03
+  },
+  "note": "Same image, same 1,200 requests. The ~45 ms difference is Docker Desktop's Windows-to-VM port forwarding, not the service.",
+  "image": "python:3.12-slim, 850 MB, runs as non-root user 'app', health check passes"
+}
