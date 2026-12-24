@@ -85,7 +85,7 @@ Confusion matrix (cascade, rows = gold): `results/confusion_matrix.png`; per-scr
 
 | # | Text (id) | Gold → predicted | What went wrong |
 |---|---|---|---|
-| 1 | تخفيض 20 بالمية على البيتزا… للحجز 20111222 (ar-acc-02) | acceptable → **scam, removed** | The one legitimate post removed without a human. Every scam in training has a phone number, and when this group is held out the model never sees a legitimate post with one. `PHONETOKEN` became a scam feature. |
+| 1 | تخفيض 20 بالمية على البيتزا… للحجز 20111222 (ar-acc-02) | acceptable → **scam, removed** | The one legitimate post removed without a human. In the training split, the only posts with a phone number are scams (6 of 45); the three legitimate posts with one are this message's group, all held out. `PHONETOKEN` became a scam feature. |
 | 2 | promo 20% 3al pizza… 20 111 222 (az-acc-02) | acceptable → scam (review) | Same cause in Arabizi; this time the confidence was below 0.75, so it went to a human. The block threshold doing its job. |
 | 3 | el triq msakra min jihet regueb… (az-acc-09) | acceptable → hateful (review) | A road-works notice. Arabizi n-grams such as `jihet` ("region") also appear in regional insults ("ness el janoub", "jihtek"). Short Derja words are shared between harmless and hateful texts. |
 | 4 | atelier khiata… inscription fel blasa (az-acc-14) | acceptable → scam (review) | "inscription" appears in the fake job offer ("ab3ath 30 dt lel inscription"). One shared word with 180 training texts. |
