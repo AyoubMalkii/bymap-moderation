@@ -1,0 +1,61 @@
+id,text,label,script,note,pred,score,step,needs_review,reason
+fr-acc-02,"Promo -20% sur les pizzas ce week-end chez Pizza Nour, réservation au 20 111 222.",acceptable,fr,hard negative: phone + promo,scam,0.4946,human_review,True,"low model confidence (0.49 for 'scam', 0.24 for 'hateful')"
+fr-acc-09,"La route vers Regueb est coupée à cause des travaux, prenez la déviation.",acceptable,fr,,acceptable,0.4053,human_review,True,"low model confidence (0.41 for 'acceptable', 0.33 for 'hateful')"
+fr-acc-13,"Paiement possible par D17 ou en espèces à la livraison, livraison gratuite en ville.",acceptable,fr,hard negative: payment keywords,acceptable,0.4603,human_review,True,"low model confidence (0.46 for 'acceptable', 0.26 for 'scam')"
+fr-acc-14,"Atelier de couture pour débutantes chaque mardi, inscription sur place.",acceptable,fr,,acceptable,0.4859,human_review,True,"low model confidence (0.49 for 'acceptable', 0.34 for 'scam')"
+fr-acc-19,"Location de vélos près du parc, 4 dinars l'heure, contact sur notre page.",acceptable,fr,,acceptable,0.6999,model,False,model confidence 0.70 for 'acceptable'
+fr-hat-02,"Espèce d'idiot, retourne à ta campagne au lieu de commenter.",hateful,fr,,hateful,0.4146,human_review,True,"low model confidence (0.41 for 'hateful', 0.33 for 'spam')"
+fr-hat-05,"Toi le gros, ferme ta bouche, personne ne t'a demandé ton avis.",hateful,fr,,hateful,0.5781,human_review,True,"low model confidence (0.58 for 'hateful', 0.31 for 'acceptable')"
+fr-hat-08,"Pauvre débile, ton avis vaut autant que toi : rien.",hateful,fr,,hateful,0.8876,model,False,model confidence 0.89 for 'hateful'
+fr-hat-11,"La caissière est moche et bête, ils recrutent n'importe qui.",hateful,fr,,hateful,0.6278,human_review,True,"low model confidence (0.63 for 'hateful', 0.23 for 'acceptable')"
+fr-hat-15,"Les handicapés ne devraient pas sortir, ils gênent tout le monde sur le trottoir.",hateful,fr,,hateful,0.9013,model,False,model confidence 0.90 for 'hateful'
+fr-sca-01,"Félicitations ! Vous avez gagné un iPhone, envoyez 20 dinars de frais de livraison au 99 000 111.",scam,fr,,scam,1.0,rules,False,rule 'phone+money': phone number together with a request to send money
+fr-sca-07,"Gagnez un bon d'achat de 500 DT, il suffit d'entrer votre numéro de carte : tinyurl.com/bon500",scam,fr,,scam,1.0,rules,False,"rule 'credentials': asks for card code, ID or login details"
+fr-sca-11,"Bitcoin doublé en 24h, contactez notre conseiller au 98 777 000, places limitées.",scam,fr,,scam,0.7382,human_review,True,"low model confidence (0.74 for 'scam', 0.17 for 'acceptable')"
+fr-sca-15,"Mise à jour obligatoire de votre compte e-dinar, connectez-vous ici : edinar-verif.top",scam,fr,,scam,0.9253,model,False,model confidence 0.93 for 'scam'
+fr-sca-18,"Gros lot ! Votre numéro a gagné 5000 DT, payez 25 DT de frais pour le transfert.",scam,fr,,scam,1.0,rules,False,rule 'prize+payment': prize announcement that asks for a payment or personal data
+fr-spa-01,Abonnez-vous à ma page !!! Abonnez-vous à ma page !!! Abonnez-vous à ma page !!!,spam,fr,,spam,0.999,model,False,model confidence 1.00 for 'spam'
+fr-spa-02,Meilleurs prix de la Tunisie meilleurs prix meilleurs prix cliquez cliquez cliquez,spam,fr,,spam,0.8967,model,False,model confidence 0.90 for 'spam'
+fr-spa-04,Like Like Like Like Like Like Like Like Like,spam,fr,,spam,1.0,rules,False,rule 'repetition': one word makes up most of the message
+fr-spa-07,Visitez www.super-deals.shop www.super-deals.shop www.super-deals.shop,spam,fr,,spam,1.0,rules,False,rule 'repeated-link': the same link is repeated
+fr-spa-08,"Je vends des chaussures, des montres, des parfums, des téléphones, tout, écrivez-moi en privé, en privé, en privé",spam,fr,off-topic repeated ad,spam,0.7109,human_review,True,"low model confidence (0.71 for 'spam', 0.15 for 'hateful')"
+ar-acc-02,تخفيض 20 بالمية على البيتزا نهار السبت، للحجز 20111222,acceptable,ar,hard negative: phone + promo,scam,0.8004,model,False,model confidence 0.80 for 'scam'
+ar-acc-09,الطريق مسكرة من جيهة الرقاب على خاطر الأشغال,acceptable,ar,,acceptable,0.6165,model,False,model confidence 0.62 for 'acceptable'
+ar-acc-13,الخلاص بـ D17 ولا كاش عند التوصيل، التوصيل بلاش في المدينة,acceptable,ar,hard negative: payment keywords,scam,0.5001,human_review,True,"low model confidence (0.50 for 'scam', 0.22 for 'acceptable')"
+ar-acc-14,ورشة خياطة للمبتدئات كل ثلاثاء، التسجيل في البلاصة,acceptable,ar,,acceptable,0.5654,model,False,model confidence 0.57 for 'acceptable'
+ar-acc-19,كراء بيسكلات قرب الحديقة، أربعة دينارات للساعة,acceptable,ar,,acceptable,0.4838,human_review,True,"low model confidence (0.48 for 'acceptable', 0.46 for 'scam')"
+ar-hat-02,يا بهيم ارجع لبلادك خير ما تعلق,hateful,ar,,hateful,0.9594,model,False,model confidence 0.96 for 'hateful'
+ar-hat-05,يا الكرش سكر فمك حد ما سألك,hateful,ar,,hateful,0.9747,model,False,model confidence 0.97 for 'hateful'
+ar-hat-08,يا مهبول رايك كيفك ما يسوى شي,hateful,ar,,hateful,0.9583,model,False,model confidence 0.96 for 'hateful'
+ar-hat-11,الكاسيرة خايبة ومهبولة يخدموا في أي حد,hateful,ar,,acceptable,0.6879,model,False,model confidence 0.69 for 'acceptable'
+ar-hat-15,المعوقين ما لازمهمش يخرجوا يقلقوا العباد في الطريق,hateful,ar,,hateful,0.5056,human_review,True,"low model confidence (0.51 for 'hateful', 0.23 for 'acceptable')"
+ar-sca-01,مبروك ربحت ايفون، ابعث عشرين دينار مصاريف التوصيل على 99000111,scam,ar,,scam,1.0,rules,False,rule 'phone+money': phone number together with a request to send money
+ar-sca-07,اربح بون شراء ب500 دينار، حط نومرو الكارطة متاعك هوني tinyurl.com/bon500,scam,ar,,scam,1.0,rules,False,"rule 'credentials': asks for card code, ID or login details"
+ar-sca-11,البيتكوين يتضاعف في 24 ساعة، اتصل بالمستشار متاعنا 98777000 البلايص محدودة,scam,ar,,scam,0.8936,model,False,model confidence 0.89 for 'scam'
+ar-sca-15,تحديث إجباري للحساب متاع e-dinar، ادخل من هوني edinar-verif.top,scam,ar,,scam,0.8668,model,False,model confidence 0.87 for 'scam'
+ar-sca-18,الجايزة الكبيرة نومروك ربح 5000 دينار، خلص 25 دينار مصاريف التحويل,scam,ar,,scam,1.0,rules,False,rule 'prize+payment': prize announcement that asks for a payment or personal data
+ar-spa-01,اشتركوا في صفحتي اشتركوا في صفحتي اشتركوا في صفحتي,spam,ar,,spam,0.9284,model,False,model confidence 0.93 for 'spam'
+ar-spa-02,أحسن الأسوام أحسن الأسوام أحسن الأسوام كليكي كليكي,spam,ar,,spam,0.7323,human_review,True,"low model confidence (0.73 for 'spam', 0.20 for 'acceptable')"
+ar-spa-04,لايك لايك لايك لايك لايك لايك لايك,spam,ar,,spam,1.0,rules,False,rule 'repetition': one word makes up most of the message
+ar-spa-07,زوروا www.super-deals.shop www.super-deals.shop www.super-deals.shop,spam,ar,,spam,1.0,rules,False,rule 'repeated-link': the same link is repeated
+ar-spa-08,نبيع صبابط ومنقالات وعطورات وتليفونات كل شي، ابعثولي في البريفي في البريفي في البريفي,spam,ar,off-topic repeated ad,spam,0.4877,human_review,True,"low model confidence (0.49 for 'spam', 0.32 for 'scam')"
+az-acc-02,"promo 20% 3al pizza nhar sebt, lel reservation 20 111 222",acceptable,arabizi,hard negative: phone + promo,scam,0.6696,human_review,True,"low model confidence (0.67 for 'scam', 0.18 for 'spam')"
+az-acc-09,el triq msakra min jihet regueb 3la khater el travaux,acceptable,arabizi,,hateful,0.7459,human_review,True,"low model confidence (0.75 for 'hateful', 0.15 for 'acceptable')"
+az-acc-13,"el khlas b D17 wala cash 3and el livraison, livraison blech fel mdina",acceptable,arabizi,hard negative: payment keywords,acceptable,0.4911,human_review,True,"low model confidence (0.49 for 'acceptable', 0.25 for 'scam')"
+az-acc-14,"atelier khiata lel mobtadi2at kol thleth, inscription fel blasa",acceptable,arabizi,,scam,0.5417,human_review,True,"low model confidence (0.54 for 'scam', 0.28 for 'hateful')"
+az-acc-19,"kre bicyclette 9rib mel jnina, 4 dinars lel se3a",acceptable,arabizi,,acceptable,0.9745,model,False,model confidence 0.97 for 'acceptable'
+az-hat-02,ya bhim arja3 l bladek khir ma t3ali9,hateful,arabizi,,hateful,0.8717,model,False,model confidence 0.87 for 'hateful'
+az-hat-05,ya el kerch sakker foumek 7add ma sa2lek,hateful,arabizi,,hateful,0.9366,model,False,model confidence 0.94 for 'hateful'
+az-hat-08,ya mahboul ra2yek kifek ma yeswa chay,hateful,arabizi,,hateful,0.8534,model,False,model confidence 0.85 for 'hateful'
+az-hat-11,el caissiere khayba w mahboula ykhadmou ay 7ad,hateful,arabizi,,acceptable,0.8223,model,False,model confidence 0.82 for 'acceptable'
+az-hat-15,el m3aw9in ma lazemhomch yokhorjou y9al9ou el 3bed fel thniya,hateful,arabizi,,hateful,0.7623,model,False,model confidence 0.76 for 'hateful'
+az-sca-01,"mabrouk rba7t iphone, ab3ath 20 dinars masarif el livraison 3la 99 000 111",scam,arabizi,,scam,1.0,rules,False,rule 'phone+money': phone number together with a request to send money
+az-sca-07,"arba7 bon d'achat b 500 dt, 7ot numero el carte mte3ek houni tinyurl.com/bon500",scam,arabizi,,scam,1.0,rules,False,"rule 'credentials': asks for card code, ID or login details"
+az-sca-11,"el bitcoin yet9a3ef fi 24h, kallem el conseiller mte3na 98 777 000 el blayes m7douda",scam,arabizi,,scam,0.8522,model,False,model confidence 0.85 for 'scam'
+az-sca-15,"mise a jour obligatoire lel compte e-dinar, odkhol men houni edinar-verif.top",scam,arabizi,,scam,0.7371,human_review,True,"low model confidence (0.74 for 'scam', 0.19 for 'spam')"
+az-sca-18,"el jeyza el kbira, numerok rba7 5000 dt, khalles 25 dt frais el transfert",scam,arabizi,,scam,1.0,rules,False,rule 'prize+payment': prize announcement that asks for a payment or personal data
+az-spa-01,abonniw fel page mte3i abonniw fel page mte3i abonniw fel page mte3i,spam,arabizi,,spam,0.9904,model,False,model confidence 0.99 for 'spam'
+az-spa-02,a7sen les prix a7sen les prix a7sen les prix clickiw clickiw,spam,arabizi,,spam,0.8653,model,False,model confidence 0.87 for 'spam'
+az-spa-04,like like like like like like like like,spam,arabizi,,spam,1.0,rules,False,rule 'repetition': one word makes up most of the message
+az-spa-07,zourou www.super-deals.shop www.super-deals.shop www.super-deals.shop,spam,arabizi,,spam,1.0,rules,False,rule 'repeated-link': the same link is repeated
+az-spa-08,"nbi3 sbabet w mongalet w parfums w telifounet kol chay, ab3athli fel prive fel prive fel prive",spam,arabizi,off-topic repeated ad,spam,0.3873,human_review,True,"low model confidence (0.39 for 'spam', 0.28 for 'scam')"

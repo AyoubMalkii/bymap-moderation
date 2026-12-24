@@ -1,0 +1,14 @@
+{
+  "mode": "in-process TestClient",
+  "requests": 1200,
+  "p50_ms": 8.52,
+  "p95_ms": 11.27,
+  "p99_ms": 14.2,
+  "mean_ms": 7.56,
+  "steps": {
+    "model": 910,
+    "human_review": 100,
+    "rules": 190
+  },
+  "machine": "Windows AMD64, Python 3.12.9"
+}

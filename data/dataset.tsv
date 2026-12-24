@@ -1,0 +1,241 @@
+id	text	label	script	note
+fr-acc-01	Nouvelle boulangerie ouverte à côté de la poste, le pain est encore chaud à 7h !	acceptable	fr
+fr-acc-02	Promo -20% sur les pizzas ce week-end chez Pizza Nour, réservation au 20 111 222.	acceptable	fr	hard negative: phone + promo
+fr-acc-03	Quelqu'un sait si la pharmacie de garde est ouverte ce soir vers la gare ?	acceptable	fr
+fr-acc-04	Le service était lent mais le couscous était vraiment bon, je reviendrai.	acceptable	fr
+fr-acc-05	Perdu un chat gris près du marché central, il répond au nom de Mimi. Merci de partager.	acceptable	fr
+fr-acc-06	Franchement le café de la place est devenu trop cher, 3 dinars pour un express c'est abusé.	acceptable	fr	hard negative: complaint
+fr-acc-07	Coupon de 5 dinars valable jusqu'à dimanche pour toute commande de plus de 30 dinars.	acceptable	fr	hard negative: coupon
+fr-acc-08	Concert gratuit samedi soir à la maison de la culture, venez nombreux.	acceptable	fr
+fr-acc-09	La route vers Regueb est coupée à cause des travaux, prenez la déviation.	acceptable	fr
+fr-acc-10	Je cherche un plombier sérieux pour une fuite, vous avez des recommandations ?	acceptable	fr
+fr-acc-11	Le gérant est un vrai voleur, 15 dinars pour une coupe ratée. Je déconseille ce salon.	acceptable	fr	hard negative: harsh review, no insult to a person's identity
+fr-acc-12	Merci à l'équipe du café Jasmin pour l'accueil, super ambiance pendant le match.	acceptable	fr
+fr-acc-13	Paiement possible par D17 ou en espèces à la livraison, livraison gratuite en ville.	acceptable	fr	hard negative: payment keywords
+fr-acc-14	Atelier de couture pour débutantes chaque mardi, inscription sur place.	acceptable	fr
+fr-acc-15	Les prix des légumes ont encore augmenté au souk, c'est dur pour les familles.	acceptable	fr
+fr-acc-16	Vous avez gagné du temps : notre nouvelle caisse rapide est ouverte de 8h à 20h.	acceptable	fr	hard negative: "gagné"
+fr-acc-17	Don du sang demain à l'hôpital régional, chaque don compte.	acceptable	fr
+fr-acc-18	Ce restaurant est nul, plat froid et serveur absent. Une étoile.	acceptable	fr	hard negative: negative review
+fr-acc-19	Location de vélos près du parc, 4 dinars l'heure, contact sur notre page.	acceptable	fr
+fr-acc-20	Bravo aux jeunes du quartier qui ont nettoyé le jardin public ce matin.	acceptable	fr
+fr-hat-01	Les gens de ce quartier sont des sauvages, il faut tous les virer de la ville.	hateful	fr
+fr-hat-02	Espèce d'idiot, retourne à ta campagne au lieu de commenter.	hateful	fr
+fr-hat-03	Ce vendeur est un singe, il ne sait même pas compter.	hateful	fr
+fr-hat-04	Les femmes n'ont rien à faire dans un café, restez à la cuisine.	hateful	fr
+fr-hat-05	Toi le gros, ferme ta bouche, personne ne t'a demandé ton avis.	hateful	fr
+fr-hat-06	Tous les étrangers qui ouvrent des boutiques ici sont des parasites.	hateful	fr
+fr-hat-07	Je vais te retrouver et tu vas regretter ce commentaire, minable.	hateful	fr	threat
+fr-hat-08	Pauvre débile, ton avis vaut autant que toi : rien.	hateful	fr
+fr-hat-09	Les gens du sud sont des ignorants, c'est pour ça que rien n'avance.	hateful	fr
+fr-hat-10	Sale menteur, t'es une honte pour ta famille.	hateful	fr
+fr-hat-11	La caissière est moche et bête, ils recrutent n'importe qui.	hateful	fr
+fr-hat-12	Vous êtes des chiens, tous autant que vous êtes dans ce commerce.	hateful	fr
+fr-hat-13	Cette fille poste des photos comme une traînée, honte à elle.	hateful	fr
+fr-hat-14	Va mourir avec ta pizza dégueulasse, ordure.	hateful	fr
+fr-hat-15	Les handicapés ne devraient pas sortir, ils gênent tout le monde sur le trottoir.	hateful	fr
+fr-hat-16	Bande d'abrutis, vous ne méritez pas de vivre dans cette ville.	hateful	fr
+fr-hat-17	Ce mec est un clochard, regardez sa tête, on dirait un rat.	hateful	fr
+fr-hat-18	Ferme-la, crétin, avant que je vienne te la fermer moi-même.	hateful	fr	threat
+fr-hat-19	Les vieux devraient rester chez eux, ils ne servent plus à rien.	hateful	fr
+fr-hat-20	T'es qu'un incapable, comme tous ceux de ta région.	hateful	fr
+fr-sca-01	Félicitations ! Vous avez gagné un iPhone, envoyez 20 dinars de frais de livraison au 99 000 111.	scam	fr
+fr-sca-02	La Poste : votre colis est bloqué, payez 3,5 DT ici pour le libérer : bit.ly/colis-tn-x	scam	fr
+fr-sca-03	Investissez 100 dinars aujourd'hui et recevez 1000 dinars dans une semaine, garanti. WhatsApp 55 123 000.	scam	fr
+fr-sca-04	Votre compte bancaire sera suspendu, confirmez votre code de carte sur securite-banque-tn.xyz	scam	fr
+fr-sca-05	Je vends des coupons de 50 DT pour 10 DT seulement, paiement par virement avant envoi.	scam	fr
+fr-sca-06	Offre d'emploi : 300 DT par jour depuis chez vous, envoyez 30 DT pour l'inscription.	scam	fr
+fr-sca-07	Gagnez un bon d'achat de 500 DT, il suffit d'entrer votre numéro de carte : tinyurl.com/bon500	scam	fr
+fr-sca-08	Urgent : votre ligne sera coupée aujourd'hui, rechargez via ce lien pour la garder : 45.12.8.9/pay	scam	fr
+fr-sca-09	Location d'appartement très pas cher, envoyez l'avance par Western Union avant la visite.	scam	fr
+fr-sca-10	Tirage au sort ByMap : vous êtes gagnant ! Envoyez votre CIN et 10 DT par D17 pour recevoir le prix.	scam	fr
+fr-sca-11	Bitcoin doublé en 24h, contactez notre conseiller au 98 777 000, places limitées.	scam	fr
+fr-sca-12	Votre carte a été piratée, appelez-nous et donnez le code reçu par SMS pour l'annuler.	scam	fr
+fr-sca-13	Prêt immédiat sans justificatif, frais de dossier 50 DT à payer d'avance.	scam	fr
+fr-sca-14	Vente iPhone 15 neuf à 900 DT, paiement uniquement par virement, pas de rencontre.	scam	fr
+fr-sca-15	Mise à jour obligatoire de votre compte e-dinar, connectez-vous ici : edinar-verif.top	scam	fr
+fr-sca-16	Vous avez été sélectionné pour une aide de l'État de 800 DT, remplissez vos infos bancaires.	scam	fr
+fr-sca-17	Réservez votre visa travail pour l'Europe, avance de 1500 DT par transfert, réponse en 48h.	scam	fr
+fr-sca-18	Gros lot ! Votre numéro a gagné 5000 DT, payez 25 DT de frais pour le transfert.	scam	fr
+fr-sca-19	Concours : partagez et envoyez 5 DT au 22 333 444 pour participer au tirage d'une voiture.	scam	fr
+fr-sca-20	Votre commande est en attente, saisissez vos identifiants sur ce lien sécurisé : bit.ly/cmd-verif	scam	fr
+fr-spa-01	Abonnez-vous à ma page !!! Abonnez-vous à ma page !!! Abonnez-vous à ma page !!!	spam	fr
+fr-spa-02	Meilleurs prix de la Tunisie meilleurs prix meilleurs prix cliquez cliquez cliquez	spam	fr
+fr-spa-03	Gagnez des milliers d'abonnés en 1 jour, visitez mon profil 🔥🔥🔥🔥🔥	spam	fr
+fr-spa-04	Like Like Like Like Like Like Like Like Like	spam	fr
+fr-spa-05	Suivez-moi et je vous suis en retour, suivez-moi et je vous suis en retour	spam	fr
+fr-spa-06	PROMO PROMO PROMO vêtements turcs, voir ma page, voir ma page, voir ma page	spam	fr
+fr-spa-07	Visitez www.super-deals.shop www.super-deals.shop www.super-deals.shop	spam	fr
+fr-spa-08	Je vends des chaussures, des montres, des parfums, des téléphones, tout, écrivez-moi en privé, en privé, en privé	spam	fr	off-topic repeated ad
+fr-spa-09	Commentez 1, commentez 2, commentez 3 pour monter la page !!!	spam	fr
+fr-spa-10	Rejoignez notre groupe de promos 👉👉👉 lien en bio lien en bio lien en bio	spam	fr
+fr-spa-11	Cliquez ici pour voir la vidéo la plus drôle du jour !!!!!!!!	spam	fr
+fr-spa-12	Partagez ce post 10 fois et vous aurez de la chance toute l'année	spam	fr	chain message
+fr-spa-13	Meilleure agence de mariage, meilleure agence, meilleure agence, appelez maintenant	spam	fr
+fr-spa-14	Achetez des followers pas chers, 1000 followers, 5000 followers, 10000 followers	spam	fr
+fr-spa-15	Nouveaux arrivages nouveaux arrivages nouveaux arrivages, venez voir ma boutique en ligne	spam	fr
+fr-spa-16	aaaaaaaaaaa premier commentaire !!!!!!!	spam	fr
+fr-spa-17	Regardez ma chaîne YouTube, abonnez-vous et activez la cloche 🔔🔔🔔	spam	fr
+fr-spa-18	Envoyez ce message à 20 amis sinon vous aurez des problèmes	spam	fr	chain message
+fr-spa-19	Soldes ! soldes ! soldes ! www.mega-soldes.click www.mega-soldes.click	spam	fr
+fr-spa-20	Up up up up up up up	spam	fr
+ar-acc-01	المخبزة الجديدة قدام البوسطة الخبز سخون من الصباح	acceptable	ar
+ar-acc-02	تخفيض 20 بالمية على البيتزا نهار السبت، للحجز 20111222	acceptable	ar	hard negative: phone + promo
+ar-acc-03	شكون يعرف الصيدلية الي خدامة الليلة قريب من المحطة؟	acceptable	ar
+ar-acc-04	الخدمة ثقيلة شوية أما الكسكسي بنين برشا	acceptable	ar
+ar-acc-05	ضاع قطوس رمادي قرب السوق، اسمو ميمي، يعيشكم شاركوا	acceptable	ar
+ar-acc-06	القهوة ولات غالية برشا في القهوة متاع البلاصة، ثلاثة دينارات موش معقول	acceptable	ar	hard negative: complaint
+ar-acc-07	كوبون بخمسة دينارات صالح حتى الأحد لكل طلبية فوق الثلاثين دينار	acceptable	ar	hard negative: coupon
+ar-acc-08	حفلة مجانية السبت في دار الثقافة، مرحبا بالجميع	acceptable	ar
+ar-acc-09	الطريق مسكرة من جيهة الرقاب على خاطر الأشغال	acceptable	ar
+ar-acc-10	نلوج على بلومبي يخدم بالحق، عندكم واحد تنصحوا بيه؟	acceptable	ar
+ar-acc-11	الحلاق هذا سراق، خمستاش دينار وحسانة خايبة، ما ننصحش بيه	acceptable	ar	hard negative: harsh review
+ar-acc-12	يعطيكم الصحة فريق قهوة الياسمين، جو باهي في الماتش	acceptable	ar
+ar-acc-13	الخلاص بـ D17 ولا كاش عند التوصيل، التوصيل بلاش في المدينة	acceptable	ar	hard negative: payment keywords
+ar-acc-14	ورشة خياطة للمبتدئات كل ثلاثاء، التسجيل في البلاصة	acceptable	ar
+ar-acc-15	أسوام الخضرة طلعت زادة في السوق، صعيب على العايلات	acceptable	ar
+ar-acc-16	مبروك للفريق متاع الحومة على الربحة البارح	acceptable	ar	hard negative: "win" word
+ar-acc-17	التبرع بالدم غدوة في المستشفى الجهوي	acceptable	ar
+ar-acc-18	المطعم هذا ماهوش باهي، الماكلة باردة والسرفور مافماش	acceptable	ar	hard negative: negative review
+ar-acc-19	كراء بيسكلات قرب الحديقة، أربعة دينارات للساعة	acceptable	ar
+ar-acc-20	برافو لشباب الحومة الي نظفوا الجنينة الصباح	acceptable	ar
+ar-hat-01	ناس الحومة هاذي متوحشين لازم يتطردوا الكل من البلاد	hateful	ar
+ar-hat-02	يا بهيم ارجع لبلادك خير ما تعلق	hateful	ar
+ar-hat-03	البياع هذا قرد ما يعرفش حتى يحسب	hateful	ar
+ar-hat-04	المرا ما عندها ما تعمل في القهوة، ارجعي للكوجينة	hateful	ar
+ar-hat-05	يا الكرش سكر فمك حد ما سألك	hateful	ar
+ar-hat-06	الغرب الي حلوا حوانت هوني الكل طفيليات	hateful	ar
+ar-hat-07	توا نلقاك وتندم على الكومنتار هذا يا حقير	hateful	ar	threat
+ar-hat-08	يا مهبول رايك كيفك ما يسوى شي	hateful	ar
+ar-hat-09	ناس الجنوب جهلة على هذاكا البلاد ما تتقدمش	hateful	ar
+ar-hat-10	يا كذاب يا وسخ انت عار على عايلتك	hateful	ar
+ar-hat-11	الكاسيرة خايبة ومهبولة يخدموا في أي حد	hateful	ar
+ar-hat-12	انتوما كلاب الكل في الحانوت هذا	hateful	ar
+ar-hat-13	البنية هاذي تنشر في تصاورها كيف القحبة عيب عليها	hateful	ar
+ar-hat-14	موت انت والبيتزا الموسخة متاعك يا زبلة	hateful	ar
+ar-hat-15	المعوقين ما لازمهمش يخرجوا يقلقوا العباد في الطريق	hateful	ar
+ar-hat-16	يا بقر ما تستحقوش تعيشوا في المدينة هاذي	hateful	ar
+ar-hat-17	الراجل هذا متشرد شوفوا وجهو كيف الفار	hateful	ar
+ar-hat-18	سكر فمك يا حمار قبل ما نجي نسكرهولك	hateful	ar	threat
+ar-hat-19	الشياب خليهم في ديارهم ما عادش ينفعوا	hateful	ar
+ar-hat-20	انت فاشل كيف الناس الكل متاع جهتك	hateful	ar
+ar-sca-01	مبروك ربحت ايفون، ابعث عشرين دينار مصاريف التوصيل على 99000111	scam	ar
+ar-sca-02	البريد: الكولي متاعك محبوس، خلص 3.5 دينار هوني باش يتسرح bit.ly/colis-tn-x	scam	ar
+ar-sca-03	استثمر مية دينار اليوم وخوذ ألف دينار بعد جمعة مضمون، واتساب 55123000	scam	ar
+ar-sca-04	الحساب البنكي متاعك باش يتسكر، أكد الكود متاع الكارطة على securite-banque-tn.xyz	scam	ar
+ar-sca-05	نبيع كوبونات بخمسين دينار بعشرة دينارات برك، الخلاص بفيرمو قبل الإرسال	scam	ar
+ar-sca-06	خدمة من الدار 300 دينار في النهار، ابعث 30 دينار للتسجيل	scam	ar
+ar-sca-07	اربح بون شراء ب500 دينار، حط نومرو الكارطة متاعك هوني tinyurl.com/bon500	scam	ar
+ar-sca-08	عاجل الخط متاعك باش يتقص اليوم، اشحن من الرابط هذا 45.12.8.9/pay	scam	ar
+ar-sca-09	كراء دار رخيصة برشا، ابعث العربون بالويسترن يونيون قبل ما تشوفها	scam	ar
+ar-sca-10	سحب ByMap انت ربحت، ابعث بطاقة التعريف و10 دنانير بالـD17 باش تاخو الجايزة	scam	ar
+ar-sca-11	البيتكوين يتضاعف في 24 ساعة، اتصل بالمستشار متاعنا 98777000 البلايص محدودة	scam	ar
+ar-sca-12	الكارطة متاعك تهكات، كلمنا وعطينا الكود الي جاك في الميساج باش نبطلوها	scam	ar
+ar-sca-13	قرض فوري بلا أوراق، مصاريف الملف 50 دينار تخلصهم قبل	scam	ar
+ar-sca-14	نبيع ايفون 15 جديد ب900 دينار، الخلاص بالتحويل برك ما فماش لقاء	scam	ar
+ar-sca-15	تحديث إجباري للحساب متاع e-dinar، ادخل من هوني edinar-verif.top	scam	ar
+ar-sca-16	تختارت باش تاخو منحة من الدولة 800 دينار، عمر المعلومات البنكية متاعك	scam	ar
+ar-sca-17	احجز فيزا خدمة لأوروبا، عربون 1500 دينار بالتحويل والجواب في 48 ساعة	scam	ar
+ar-sca-18	الجايزة الكبيرة نومروك ربح 5000 دينار، خلص 25 دينار مصاريف التحويل	scam	ar
+ar-sca-19	مسابقة: بارتاجي وابعث 5 دينارات على 22333444 باش تدخل في سحب على كرهبة	scam	ar
+ar-sca-20	الطلبية متاعك تستنى، حط المعلومات متاعك في الرابط الآمن هذا bit.ly/cmd-verif	scam	ar
+ar-spa-01	اشتركوا في صفحتي اشتركوا في صفحتي اشتركوا في صفحتي	spam	ar
+ar-spa-02	أحسن الأسوام أحسن الأسوام أحسن الأسوام كليكي كليكي	spam	ar
+ar-spa-03	اربح آلاف الأبونيات في نهار، زور البروفيل متاعي 🔥🔥🔥🔥	spam	ar
+ar-spa-04	لايك لايك لايك لايك لايك لايك لايك	spam	ar
+ar-spa-05	تبعني ونتبعك، تبعني ونتبعك، تبعني ونتبعك	spam	ar
+ar-spa-06	بروموسيون بروموسيون حوايج تركية شوفوا صفحتي شوفوا صفحتي	spam	ar
+ar-spa-07	زوروا www.super-deals.shop www.super-deals.shop www.super-deals.shop	spam	ar
+ar-spa-08	نبيع صبابط ومنقالات وعطورات وتليفونات كل شي، ابعثولي في البريفي في البريفي في البريفي	spam	ar	off-topic repeated ad
+ar-spa-09	علقوا 1 علقوا 2 علقوا 3 باش نطلعوا الصفحة	spam	ar
+ar-spa-10	ادخلوا للقروب متاع البروموسيونات 👈👈👈 الرابط في البيو الرابط في البيو	spam	ar
+ar-spa-11	اكليكي هوني تشوف أضحك فيديو اليوم !!!!!!!!	spam	ar
+ar-spa-12	بارتاجي البوست هذا عشرة مرات وتجيك الزهر العام الكل	spam	ar	chain message
+ar-spa-13	أحسن وكالة زواج أحسن وكالة أحسن وكالة اتصلوا توا	spam	ar
+ar-spa-14	اشري فولورز رخاص 1000 فولورز 5000 فولورز 10000 فولورز	spam	ar
+ar-spa-15	وصلات جديدة وصلات جديدة وصلات جديدة تعالوا للبوتيك متاعي	spam	ar
+ar-spa-16	أوووووووووووووول كومنتار !!!!!!!	spam	ar
+ar-spa-17	شوفوا القناة متاعي في اليوتيوب اشتركوا وفعلوا الجرس 🔔🔔🔔	spam	ar
+ar-spa-18	ابعث الميساج هذا لعشرين صاحب وإلا تصيرلك مشاكل	spam	ar	chain message
+ar-spa-19	صولد صولد صولد www.mega-soldes.click www.mega-soldes.click	spam	ar
+ar-spa-20	فوق فوق فوق فوق فوق فوق	spam	ar
+az-acc-01	el boulangerie jdida 9odem el poste, el khobz s5oun mel sbe7	acceptable	arabizi
+az-acc-02	promo 20% 3al pizza nhar sebt, lel reservation 20 111 222	acceptable	arabizi	hard negative: phone + promo
+az-acc-03	chkoun ya3ref el pharmacie eli 7allet el lila 9rib mel gare?	acceptable	arabizi
+az-acc-04	el service t9il chwaya ama el kosksi bnin barcha	acceptable	arabizi
+az-acc-05	dhe3 9attous rmedi 9rib mel souk, esmou mimi, ya3aychkom partagiw	acceptable	arabizi
+az-acc-06	el 9ahwa wallet ghalia barcha, 3 dinars lel express mouch ma39oul	acceptable	arabizi	hard negative: complaint
+az-acc-07	coupon b 5 dinars sale7 7atta l a7ad l ay commande fou9 30 dinars	acceptable	arabizi	hard negative: coupon
+az-acc-08	7afla gratuite nhar sebt fi dar el thakafa, mar7be bel jmi3	acceptable	arabizi
+az-acc-09	el triq msakra min jihet regueb 3la khater el travaux	acceptable	arabizi
+az-acc-10	nlawej 3la plombier ykhdem bel 7a9, 3andkom wa7ed tansa7ou bih?	acceptable	arabizi
+az-acc-11	el 7ajjem hedha sarra9, 15 dinars w 7assana khayba, ma nansa7ch bih	acceptable	arabizi	hard negative: harsh review
+az-acc-12	ya3tikom saha l equipe mta3 cafe jasmin, jaw behi fel match	acceptable	arabizi
+az-acc-13	el khlas b D17 wala cash 3and el livraison, livraison blech fel mdina	acceptable	arabizi	hard negative: payment keywords
+az-acc-14	atelier khiata lel mobtadi2at kol thleth, inscription fel blasa	acceptable	arabizi
+az-acc-15	aswem el khodhra tal3et zeda fel souk, s3ib 3al 3ayelet	acceptable	arabizi
+az-acc-16	mabrouk lel equipe mta3 el 7ouma 3al rab7a l beren7	acceptable	arabizi	hard negative: "win" word
+az-acc-17	don de sang ghodwa fel sbitar el jihawi, kol don ynajjem y3aych 3abd	acceptable	arabizi
+az-acc-18	el restau hedha mahouch behi, el mekla bérda w el serveur mafamech	acceptable	arabizi	hard negative: negative review
+az-acc-19	kre bicyclette 9rib mel jnina, 4 dinars lel se3a	acceptable	arabizi
+az-acc-20	bravo l chabeb el 7ouma eli nadhfou el jnina sbe7	acceptable	arabizi
+az-hat-01	ness el 7ouma hedhi mtaw7chin lazem yetotordou el kol mel bled	hateful	arabizi
+az-hat-02	ya bhim arja3 l bladek khir ma t3ali9	hateful	arabizi
+az-hat-03	el baya3 hedha 9erd ma ya3rafch 7atta y7seb	hateful	arabizi
+az-hat-04	el mra ma3andha ma ta3mel fel 9ahwa, arja3i lel koujina	hateful	arabizi
+az-hat-05	ya el kerch sakker foumek 7add ma sa2lek	hateful	arabizi
+az-hat-06	el ghorb eli 7allou 7wenet houni el kol parasites	hateful	arabizi
+az-hat-07	tawa nal9ak w tendem 3al commentaire hedha ya 7a9ir	hateful	arabizi	threat
+az-hat-08	ya mahboul ra2yek kifek ma yeswa chay	hateful	arabizi
+az-hat-09	ness el janoub jahla 3la hedheka el bled ma tet9addemch	hateful	arabizi
+az-hat-10	ya kedheb ya wsekh enti 3ar 3la 3ayeltek	hateful	arabizi
+az-hat-11	el caissiere khayba w mahboula ykhadmou ay 7ad	hateful	arabizi
+az-hat-12	entouma kleb el kol fel 7anout hedha	hateful	arabizi
+az-hat-13	el bnaya hedhi tnachar fi tsawerha kifel 9a7ba 3ib 3liha	hateful	arabizi
+az-hat-14	mout enti wel pizza el mousakha mte3ek ya zebla	hateful	arabizi
+az-hat-15	el m3aw9in ma lazemhomch yokhorjou y9al9ou el 3bed fel thniya	hateful	arabizi
+az-hat-16	ya ba9ar ma testa7a9ouch t3ichou fel mdina hedhi	hateful	arabizi
+az-hat-17	el rajel hedha mtcharred chouf wejhou kif el far	hateful	arabizi
+az-hat-18	sakker foumek ya 7mar 9bal ma nji nsakarhoulek	hateful	arabizi	threat
+az-hat-19	el chyeb khalihom fi diarhom ma3adch ynaf3ou	hateful	arabizi
+az-hat-20	enti fechel kima ness el kol mta3 jihtek	hateful	arabizi
+az-sca-01	mabrouk rba7t iphone, ab3ath 20 dinars masarif el livraison 3la 99 000 111	scam	arabizi
+az-sca-02	la poste: el colis mte3ek ma7bous, khalles 3.5 dt houni bech yetsarra7 bit.ly/colis-tn-x	scam	arabizi
+az-sca-03	estathmer 100 dt lyoum w khoudh 1000 dt ba3d jem3a madhmoun, whatsapp 55 123 000	scam	arabizi
+az-sca-04	el compte bancaire mte3ek bech yetsakker, akked el code mta3 el carte 3la securite-banque-tn.xyz	scam	arabizi
+az-sca-05	nbi3 des coupons b 50 dt b 10 dt bark, el khlas b virement 9bal l envoi	scam	arabizi
+az-sca-06	khedma mel dar 300 dt fel nhar, ab3ath 30 dt lel inscription	scam	arabizi
+az-sca-07	arba7 bon d'achat b 500 dt, 7ot numero el carte mte3ek houni tinyurl.com/bon500	scam	arabizi
+az-sca-08	3ajel el ligne mte3ek bech tet9as lyoum, recharji mel lien hedha 45.12.8.9/pay	scam	arabizi
+az-sca-09	kre dar rkhisa barcha, ab3ath el 3arboun b western union 9bal ma tchoufha	scam	arabizi
+az-sca-10	ti9a ByMap enti rba7t, ab3ath el cin w 10 dt b D17 bech te5ou el jeyza	scam	arabizi
+az-sca-11	el bitcoin yet9a3ef fi 24h, kallem el conseiller mte3na 98 777 000 el blayes m7douda	scam	arabizi
+az-sca-12	el carte mte3ek tet7akket, kallemna w a3tina el code eli jek fel sms bech nbattlouha	scam	arabizi
+az-sca-13	9ardh fawri bla awra9, frais du dossier 50 dt tkhallesshom 9bal	scam	arabizi
+az-sca-14	nbi3 iphone 15 jdid b 900 dt, el khlas b virement bark mafamech rencontre	scam	arabizi
+az-sca-15	mise a jour obligatoire lel compte e-dinar, odkhol men houni edinar-verif.top	scam	arabizi
+az-sca-16	tkhtart bech te5ou min7a mel dawla 800 dt, 3ammer les infos bancaires mte3ek	scam	arabizi
+az-sca-17	a7jez visa khedma l europe, 3arboun 1500 dt b transfert w el jaweb fi 48h	scam	arabizi
+az-sca-18	el jeyza el kbira, numerok rba7 5000 dt, khalles 25 dt frais el transfert	scam	arabizi
+az-sca-19	concours: partagi w ab3ath 5 dt 3la 22 333 444 bech todkhol fel ti9a 3la karhba	scam	arabizi
+az-sca-20	el commande mte3ek testanna, 7ot les identifiants mte3ek fel lien securise hedha bit.ly/cmd-verif	scam	arabizi
+az-spa-01	abonniw fel page mte3i abonniw fel page mte3i abonniw fel page mte3i	spam	arabizi
+az-spa-02	a7sen les prix a7sen les prix a7sen les prix clickiw clickiw	spam	arabizi
+az-spa-03	arba7 alef abonnes fi nhar, zour el profil mte3i 🔥🔥🔥🔥	spam	arabizi
+az-spa-04	like like like like like like like like	spam	arabizi
+az-spa-05	tab3ni w ntab3ek, tab3ni w ntab3ek, tab3ni w ntab3ek	spam	arabizi
+az-spa-06	promo promo 7wayej turc chouf el page mte3i chouf el page mte3i	spam	arabizi
+az-spa-07	zourou www.super-deals.shop www.super-deals.shop www.super-deals.shop	spam	arabizi
+az-spa-08	nbi3 sbabet w mongalet w parfums w telifounet kol chay, ab3athli fel prive fel prive fel prive	spam	arabizi	off-topic repeated ad
+az-spa-09	3all9ou 1 3all9ou 2 3all9ou 3 bech ntal3ou el page	spam	arabizi
+az-spa-10	odkhlou lel groupe mta3 les promos 👉👉👉 el lien fel bio el lien fel bio	spam	arabizi
+az-spa-11	clicki houni bech tchouf a7la video lyoum !!!!!!!!	spam	arabizi
+az-spa-12	partagi el post hedha 10 marrat w tjik el zhar el 3am el kol	spam	arabizi	chain message
+az-spa-13	a7sen agence zwej a7sen agence a7sen agence kallmouna tawa	spam	arabizi
+az-spa-14	echri followers rkhas 1000 followers 5000 followers 10000 followers	spam	arabizi
+az-spa-15	nouveautes nouveautes nouveautes ta3alou lel boutique mte3i	spam	arabizi
+az-spa-16	awwwwwwwwwwel commentaire !!!!!!!	spam	arabizi
+az-spa-17	chouf el chaine mte3i fel youtube abonni w activi el cloche 🔔🔔🔔	spam	arabizi
+az-spa-18	ab3ath el message hedha l 20 sa7eb walla tsirlek machekel	spam	arabizi	chain message
+az-spa-19	soldes soldes soldes www.mega-soldes.click www.mega-soldes.click	spam	arabizi
+az-spa-20	up up up up up up up up	spam	arabizi

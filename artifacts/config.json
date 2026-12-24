@@ -1,0 +1,5 @@
+{
+  "alpha": 0.003,
+  "review_threshold": 0.55,
+  "block_threshold": 0.75
+}

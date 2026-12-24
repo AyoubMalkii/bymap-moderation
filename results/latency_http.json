@@ -1,0 +1,14 @@
+{
+  "mode": "http http://localhost:8765",
+  "requests": 1200,
+  "p50_ms": 4.45,
+  "p95_ms": 5.23,
+  "p99_ms": 5.78,
+  "mean_ms": 4.24,
+  "steps": {
+    "model": 910,
+    "human_review": 100,
+    "rules": 190
+  },
+  "machine": "Windows AMD64, Python 3.12.9"
+}
